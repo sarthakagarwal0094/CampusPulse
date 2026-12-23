@@ -1,0 +1,8 @@
+[functions.create-coordinator]
+verify_jwt = true
+
+[functions.reset-user-password]
+verify_jwt = true
+
+[auth.email]
+enable_confirmations = false
