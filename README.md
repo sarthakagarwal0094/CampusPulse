@@ -1,6 +1,7 @@
 # CampusPulse
 
 CampusPulse is a React + Vite college event management frontend for administrators, coordinators, and students. It runs without a backend and stores its workspace in the current browser.
+# Project Live at: https://campus-pulse-pi-sand.vercel.app/
 
 ## Features
 
